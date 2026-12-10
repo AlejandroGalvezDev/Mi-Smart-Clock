@@ -11,6 +11,8 @@ Investigación técnica y documentación comunitaria sobre el desbloqueo del Xia
 
 ## Documentos
 
+- [Estudio exhaustivo de modificaciones (2026-12-10)](ESTUDIO_MODS_MI_SMART_CLOCK.md): listado de 20 modificaciones/firmwares/mejoras con características, requisitos, riesgos y enlaces; detalle por áreas, problemas comunes y workarounds, herramientas y flujo operativo.
+- [Estudio anterior (2026-12-03)](ESTUDIO_MODS_MI_SMART_CLOCK_2026-12-03.bak.md): versión previa conservada como respaldo.
 - [Investigación de firmware y asistentes](docs/INVESTIGACION-FIRMWARE-ASISTENTES.md): opciones, hardware, procedimiento general, riesgos, incidencias y fuentes.
 - [Notas del documento de partida](docs/NOTAS-DOCUMENTO-ORIGINAL.md): resumen de las hipótesis y propuestas incluidas en el archivo inicial aportado para el proyecto, separando lo confirmado de lo que requiere pruebas.
 
